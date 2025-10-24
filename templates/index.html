@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="timer">
+  <div class="time-display" id="timeDisplay">--:--</div>
+  <div class="status" id="statusDisplay">IDLE</div>
+  <div class="controls">
+    <button id="startFocus">Start Focus</button>
+    <button id="startBreak">Start Break</button>
+    <button id="completeSession" disabled>Complete</button>
+    <button id="cancelSession" disabled>Cancel</button>
+  </div>
+  <div class="next-phase" id="nextPhase"></div>
+</section>
+<script type="module" src="/static/js/timer.js"></script>
+{% endblock %}

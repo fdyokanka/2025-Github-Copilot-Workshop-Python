@@ -1,0 +1,11 @@
+body {font-family: system-ui, sans-serif; margin:0; padding:0; background:#111; color:#eee;}
+header {padding:1rem; background:#222; display:flex; gap:2rem; align-items:center;}
+nav a {color:#9cf; text-decoration:none; margin-right:.5rem;}
+.timer {display:flex; flex-direction:column; align-items:center; padding:2rem;}
+.time-display {font-size:4rem; letter-spacing:.05em; margin-bottom:1rem;}
+.controls button {margin:.3rem; padding:.6rem 1rem; font-size:1rem;}
+.status {margin:.5rem 0; font-weight:bold;}
+.next-phase {margin-top:1rem; font-style:italic; color:#ccc;}
+button {background:#333; color:#fff; border:1px solid #444; border-radius:4px; cursor:pointer;}
+button:hover {background:#444;}
+button:disabled {opacity:.4; cursor:not-allowed;}
